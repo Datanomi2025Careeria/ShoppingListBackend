@@ -1,0 +1,6 @@
+@ShoppingListBackend_HostAddress = http://localhost:5031
+
+GET {{ShoppingListBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
